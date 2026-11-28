@@ -116,6 +116,88 @@ python3 loopnet_agent.py tools     # list Cotlet.dev tools
 python3 loopnet_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in LoopNet
+
+These are real jobs LoopNet users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in LoopNet account.
+
+### Leads and inquiries
+
+#### Can AI tell me which LoopNet leads are real and flag the scam inquiries?
+
+Yes. With Cotlet, ChatGPT or Claude reads each lead on the Leads page of your signed-in LoopNet account, with company, email domain and message, and flags signs of a scam. Nothing is answered or sent. You decide what to reply.
+
+Ask your agent: "List this week's leads on my LoopNet listings and flag the ones that look like scam inquiries, with the reason for each flag."
+
+As an API endpoint: Yes. Do the check once with your agent in Cotlet and save it as an endpoint, then call it every morning from n8n, Make or Zapier to get the flagged leads in Slack or email.
+
+#### Can I get LoopNet leads into my CRM without Zapier and email parsing?
+
+Yes. LoopNet has no Zapier app, and its Leads page exports one listing at a time. With Cotlet, your agent reads the Leads page of each listing in your signed-in account and copies name, email, phone and property into your CRM or a sheet.
+
+Ask your agent: "Copy every new lead from my LoopNet listings into my CRM sheet with name, email, phone and property. Skip the ones already in the sheet."
+
+As an API endpoint: Yes. Save the lead copy as an endpoint in Cotlet, with a since date as input, and call it every morning from n8n, Make or Zapier to add new leads to your CRM.
+
+### Reports and owners
+
+#### Can AI pull views, leads and favorites for each LoopNet listing and draft an update for each owner?
+
+Yes. LoopNet's Listing Performance reports show views, leads and favorites per listing. With Cotlet, ChatGPT or Claude reads them for the week in your signed-in account and drafts one update per owner. Nothing is sent until you say yes.
+
+Ask your agent: "Pull views, leads and favorites for each of my LoopNet listings this week and draft a short update for each owner."
+
+As an API endpoint: Yes. Save the weekly numbers as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to email each owner their report.
+
+#### How do I see who viewed my LoopNet listing?
+
+Partly. LoopNet's Listing Performance reports and the Listing Dashboard export show counts of views, leads and favorites, and the Data Room reports who signed the NDA. The help centre shows no list of named visitors. With Cotlet, your agent reads those reports for you.
+
+Ask your agent: "Show how many views, leads and favorites each of my LoopNet listings got this month and who opened the Data Room."
+
+As an API endpoint: Yes. Save the view and Data Room numbers as an endpoint in Cotlet and call it from n8n, Make or a script every Monday.
+
+#### How do I export my LoopNet listings to Excel or a sheet with address, size, price and status?
+
+Yes. LoopNet's Listing Dashboard has an Export button for a detailed report of your listings. With Cotlet, your agent can also read each active listing in your signed-in account and keep a sheet of address, size, price and status up to date.
+
+Ask your agent: "Put all my active LoopNet listings in a sheet with address, size, price and status."
+
+As an API endpoint: Yes. Save the listing export as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to refresh a Google Sheet.
+
+### Listing upkeep
+
+#### Can AI check my LoopNet listings for empty fields, old photos or prices that differ from my sheet?
+
+Yes. With Cotlet, ChatGPT or Claude opens each listing in your signed-in LoopNet account, checks the required fields and photos, compares the price with the sheet you give it and lists what to fix. Nothing changes in LoopNet.
+
+Ask your agent: "Check my LoopNet listings for empty required fields, old photos or prices that differ from my sheet. List what to fix for each listing."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to get the fix list by email.
+
+#### Can I change the asking rent or mark a suite leased on LoopNet with AI, and automate listing updates?
+
+Yes. With Cotlet, ChatGPT or Claude opens the listing in your signed-in LoopNet account, makes the change, such as a new rent or a leased status, and shows it to you first. Nothing changes until you say yes.
+
+Ask your agent: "Change the asking rent on Suite 200 to $24/SF and mark Suite 310 leased. Show me the changes before saving."
+
+As an API endpoint: Yes. Save the update as an endpoint in Cotlet, with the suite and the new price as inputs, and call it from n8n, Make or a script after your OK.
+
+### Prospecting and marketing
+
+#### Can AI check my saved LoopNet searches every morning and list new listings with the broker's contact?
+
+Yes. With Cotlet, your agent opens your saved searches in your signed-in LoopNet account each morning, lists the new listings that match and adds the listing broker's contact. It only reads. Nothing is sent or changed.
+
+Ask your agent: "Check my saved LoopNet searches and list new listings that match since yesterday, with the broker's name, phone and email."
+
+As an API endpoint: Yes. Save the saved search check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the new matches in email or Slack.
+
+#### Can AI draft a CDX Mail campaign in LoopNet for my new listing?
+
+Yes. LoopNet's CDX Mail shares your listings by email. With Cotlet, ChatGPT or Claude builds the campaign for your new listing in your signed-in account and picks your contact list. Nothing is sent until you say yes. Check LoopNet's own rules before you allow a send.
+
+Ask your agent: "Draft a CDX Mail campaign for my new retail listing to my contact list. Send nothing before my OK."
+
 ## Questions from LoopNet users
 
 **Does LoopNet have an API?**
